@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmednur Adem Aliyi - Public Health Researcher | Upwork Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f7fa;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .contact-item i {
+            font-style: normal;
+            background: rgba(255,255,255,0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .left-column, .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .section {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .section h3 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+        
+        .experience-item, .education-item, .publication-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .experience-item:last-child, .education-item:last-child, .publication-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .job-title {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.1rem;
+        }
+        
+        .company {
+            color: #3498db;
+            font-weight: 500;
+        }
+        
+        .period {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin: 5px 0;
+        }
+        
+        .responsibilities {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+        
+        .responsibilities li {
+            margin-bottom: 5px;
+        }
+        
+        .skill-tag {
+            display: inline-block;
+            background: #e8f4fc;
+            color: #2c3e50;
+            padding: 5px 12px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #d1e7f5;
+        }
+        
+        .language-level {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .language-level:last-child {
+            border-bottom: none;
+        }
+        
+        .language-name {
+            font-weight: 500;
+        }
+        
+        .level {
+            color: #27ae60;
+            font-weight: 500;
+        }
+        
+        .publication-item {
+            font-size: 0.95rem;
+        }
+        
+        .pub-authors {
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        
+        .pub-title {
+            margin: 5px 0;
+            color: #2c3e50;
+        }
+        
+        .pub-year {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .stat-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #3498db;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+        
+        .reference-item {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #27ae60;
+        }
+        
+        .reference-name {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .reference-position {
+            color: #3498db;
+            font-size: 0.95rem;
+            margin: 5px 0;
+        }
+        
+        .reference-contact {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+        
+        .highlight {
+            color: #e74c3c;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AHMEDNUR ADEM ALIYI</h1>
+        <h2>Public Health Researcher (Epidemiologist and Biostatistician)</h2>
+        <div class="contact-info">
+            <div class="contact-item"><i>📧</i> ahmedhariro@gmail.com</div>
+            <div class="contact-item"><i>📱</i> +251924051855</div>
+            <div class="contact-item"><i>📍</i> Ethiopia</div>
+            <div class="contact-item"><i>🎓</i> ORCID: 0000-0001-9087-5393</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="left-column">
+            <div class="section">
+                <h3>PROFILE SUMMARY</h3>
+                <p>Experienced Lecturer and Researcher in Public Health with <span class="highlight">over 8 years</span> of professional experience. Specialized in Epidemiology and Biostatistics with a Master's from Addis Ababa University and BSc from Dilla University. Skilled in teaching, research design, data analysis, scientific writing, and community service.</p>
+                <p>Published <span class="highlight">13 papers</span> in international peer-reviewed journals and serves as a reviewer for high-quality journals. Committed to advancing public health outcomes through evidence-based research and community engagement.</p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">13</div>
+                        <div class="stat-label">Publications</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Universities</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4+</div>
+                        <div class="stat-label">Research Roles</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>WORK EXPERIENCE</h3>
+                <div class="experience-item">
+                    <div class="job-title">Associate Researcher</div>
+                    <div class="company">Armauer Hansen Research Institute</div>
+                    <div class="period">June 2025 - Current | Addis Ababa, Ethiopia</div>
+                    <ul class="responsibilities">
+                        <li>Develop SOPs, training manuals, and data collection tools</li>
+                        <li>Train and coordinate data collectors for field surveys</li>
+                        <li>Conduct interviews and provide supervisory support</li>
+                        <li>Oversee data quality using REDCap systems</li>
+                        <li>Analyze quantitative and qualitative data</li>
+                        <li>Draft manuscripts, reports, and contribute to publications</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-title">Lecturer</div>
+                    <div class="company">Madda Walabu University</div>
+                    <div class="period">November 2016 - Current | Robe, Ethiopia</div>
+                    <ul class="responsibilities">
+                        <li>Teach and examine public health courses</li>
+                        <li>Plan and design research activities and programs</li>
+                        <li>Develop research strategies for the school</li>
+                        <li>Provide expert advice to students and external bodies</li>
+                        <li>Present scientific papers at conferences</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-title">Community Based Education Office Coordinator</div>
+                    <div class="company">Madda Walabu University</div>
+                    <div class="period">February 2024 - Current | Robe, Ethiopia</div>
+                    <ul class="responsibilities">
+                        <li>Develop and oversee community-based education programs</li>
+                        <li>Provide guidance and resources for faculty and students</li>
+                        <li>Establish monitoring and evaluation systems</li>
+                        <li>Promote interdisciplinary collaboration</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>PUBLICATIONS (Selected)</h3>
+                <div class="publication-item">
+                    <div class="pub-authors">Aliyi, A. A., Deyessa, N., & Dilnessie, M. Y.</div>
+                    <div class="pub-title">Effect of maternal near miss on neonatal mortality in selected hospitals: Prospective cohort study, Southeast Ethiopia</div>
+                    <div class="pub-year">2021</div>
+                </div>
+                
+                <div class="publication-item">
+                    <div class="pub-authors">Aliyi AA, Ketaro MK, Engida ZT, et al.</div>
+                    <div class="pub-title">Risk perception, community myth, and practices towards COVID-19 pandemic in Southeast Ethiopia</div>
+                    <div class="pub-year">2022</div>
+                </div>
+                
+                <div class="publication-item">
+                    <div class="pub-authors">Aliyi, A. A., Hashim, M. A., & Abdurebi, M. J.</div>
+                    <div class="pub-title">Prevalence of injury and utilization of personal protective equipment among building construction workers in Bale and West Arsi Zones</div>
+                    <div class="pub-year">2024</div>
+                </div>
+                
+                <p style="margin-top: 15px; font-style: italic; color: #7f8c8d;">+10 more publications in international peer-reviewed journals</p>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="section">
+                <h3>EDUCATION</h3>
+                <div class="education-item">
+                    <div class="job-title">Master of Public Health</div>
+                    <div class="company">Epidemiology and Biostatistics</div>
+                    <div class="period">Addis Ababa University | 2017-2019</div>
+                    <div class="period"><strong>Grade:</strong> 3.76 | <strong>Thesis:</strong> Very Good</div>
+                    <p>Thesis: Effect of maternal near miss on neonatal mortality in selected hospitals</p>
+                </div>
+                
+                <div class="education-item">
+                    <div class="job-title">Bachelor of Science in Public Health</div>
+                    <div class="company">Dilla University</div>
+                    <div class="period">2011-2015</div>
+                    <div class="period"><strong>Grade:</strong> 3.87 (Very Great Distinction)</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>TECHNICAL SKILLS</h3>
+                <div>
+                    <h4 style="margin-bottom: 10px; color: #2c3e50;">Statistical Software</h4>
+                    <span class="skill-tag">IBM SPSS</span>
+                    <span class="skill-tag">STATA</span>
+                    <span class="skill-tag">Epidata</span>
+                </div>
+                
+                <div style="margin-top: 15px;">
+                    <h4 style="margin-bottom: 10px; color: #2c3e50;">Data Collection Tools</h4>
+                    <span class="skill-tag">REDCap</span>
+                    <span class="skill-tag">Kobo Collect</span>
+                </div>
+                
+                <div style="margin-top: 15px;">
+                    <h4 style="margin-bottom: 10px; color: #2c3e50">Microsoft Office</h4>
+                    <span class="skill-tag">Word</span>
+                    <span class="skill-tag">Excel</span>
+                    <span class="skill-tag">PowerPoint</span>
+                    <span class="skill-tag">Access</span>
+                </div>
+                
+                <div style="margin-top: 15px;">
+                    <h4 style="margin-bottom: 10px; color: #2c3e50">Other Tools</h4>
+                    <span class="skill-tag">Mendeley</span>
+                    <span class="skill-tag">Google Meet</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>LANGUAGE SKILLS</h3>
+                <div class="language-level">
+                    <div class="language-name">Afan Oromo</div>
+                    <div class="level">Native Speaker</div>
+                </div>
+                <div class="language-level">
+                    <div class="language-name">English</div>
+                    <div class="level">C1 (IELTS 7.0)</div>
+                </div>
+                <div class="language-level">
+                    <div class="language-name">Amharic</div>
+                    <div class="level">C1-C2 Proficient</div>
+                </div>
+                <p style="margin-top: 10px; font-size: 0.9rem; color: #7f8c8d;">
+                    CEFR Levels: A1/A2 (Basic) | B1/B2 (Independent) | C1/C2 (Proficient)
+                </p>
+            </div>
+
+            <div class="section">
+                <h3>TRAININGS & CERTIFICATIONS</h3>
+                <span class="skill-tag">Advanced Grant Writing</span>
+                <span class="skill-tag">Meta-analysis & Systematic Review</span>
+                <span class="skill-tag">Generative AI & Cloud Computing</span>
+                <span class="skill-tag">Leadership & Good Governance</span>
+                <span class="skill-tag">Qualitative Data Analysis</span>
+                <span class="skill-tag">COVID-19 Contact Tracing</span>
+                <span class="skill-tag">Infection Prevention</span>
+                <span class="skill-tag">Non-communicable Disease Epidemiology</span>
+            </div>
+
+            <div class="section">
+                <h3>REFERENCES</h3>
+                <div class="reference-item">
+                    <div class="reference-name">Yohannis H/Michael, PhD</div>
+                    <div class="reference-position">RESONATE Project Leader, Armauer Hansen Research Institute</div>
+                    <div class="reference-contact">+251917810251 | yohannes.h.michael@gmail.com</div>
+                </div>
+                
+                <div class="reference-item">
+                    <div class="reference-name">Yimer Seid, Assistant Professor</div>
+                    <div class="reference-position">Head of Department of Preventive Medicine, Addis Ababa University</div>
+                    <div class="reference-contact">+251911730505 | yimer0505@gmail.com</div>
+                </div>
+                
+                <div class="reference-item">
+                    <div class="reference-name">Mengistu Yilma Dilnessie, PhD</div>
+                    <div class="reference-position">School of Public Health, Addis Ababa University</div>
+                    <div class="reference-contact">+251913593241 | newmany55@gmail.com</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2024 Ahmednur Adem Aliyi | Public Health Researcher & Epidemiologist</p>
+        <p>This profile is optimized for Upwork and professional networking platforms</p>
+    </div>
+
+    <script>
+        // Simple script to add interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click event to contact items
+            const contactItems = document.querySelectorAll('.contact-item');
+            contactItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const text = this.textContent.trim();
+                    navigator.clipboard.writeText(text).then(() => {
+                        const originalText = this.innerHTML;
+                        this.innerHTML = '📋 Copied!';
+                        setTimeout(() => {
+                            this.innerHTML = originalText;
+                        }, 1500);
+                    });
+                });
+                item.style.cursor = 'pointer';
+            });
+
+            // Add hover effect to skill tags
+            const skillTags = document.querySelectorAll('.skill-tag');
+            skillTags.forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                    this.style.boxShadow = '0 4px 8px rgba(0,0,0,0.1)';
+                });
+                tag.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
